@@ -1,6 +1,6 @@
 # Online-fix.me tutorial for Linux users
 
-> The only official domains are [online-fix.me](online-fix.me) and [cs.rin.ru](cs.rin.ru)
+> The only official domains are [online-fix.me](https://online-fix.me) and [cs.rin.ru](https://cs.rin.ru)
 
 ## Usage
 - Bypass steam family restrictions
